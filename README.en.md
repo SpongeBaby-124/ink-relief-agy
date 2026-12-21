@@ -79,7 +79,7 @@ Clone this repository (or unpack the `.zip` from [Releases](https://github.com/S
 Also using **DeepSeek Harness (DSH)**? Check out the companion edition featuring **true Gaussian frosted-glass menus & sidebars, an auto-hiding top bar, dark mode adaptation, and a live vermilion seal tuner**:
 
 - Repository: [`SpongeBaby-124/ink-relief-dsh`](https://github.com/SpongeBaby-124/ink-relief-dsh)
-- Install via CLI: `dsh plugin --profile web add ink-relief-dsh`
+- Install via CLI: `dsh plugin --profile web add github:SpongeBaby-124/ink-relief-dsh`
 
 ---
 

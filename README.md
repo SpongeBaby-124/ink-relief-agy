@@ -79,7 +79,7 @@ agy plugin install https://github.com/SpongeBaby-124/ink-relief-agy
 如果你同时使用 **DeepSeek Harness (DSH)**，欢迎体验带**真·高斯毛玻璃弹窗/侧边栏、沉浸式自动隐藏顶栏与右下角朱砂「墨」印调参面板**的专属版本：
 
 - 仓库地址：[`SpongeBaby-124/ink-relief-dsh`](https://github.com/SpongeBaby-124/ink-relief-dsh)
-- 一行安装：`dsh plugin --profile web add ink-relief-dsh`
+- 一行安装：`dsh plugin --profile web add github:SpongeBaby-124/ink-relief-dsh`
 
 ---
 
