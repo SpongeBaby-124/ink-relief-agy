@@ -8,7 +8,7 @@
 
 [简体中文](./README.md) | English · **Sister Repo (DeepSeek Harness Frosted-Glass Edition)**: [`SpongeBaby-124/ink-relief-dsh`](https://github.com/SpongeBaby-124/ink-relief-dsh)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-14171A.svg)](./LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-B22E28.svg)](./LICENSE)
 [![Google Antigravity](https://img.shields.io/badge/Google%20Antigravity-Theme%20Plugin-14171A.svg)](https://antigravity.google/docs/themes)
 [![WCAG AA](https://img.shields.io/badge/Contrast-WCAG%20AA%20Passed-1F6347.svg)](#)
 
@@ -85,5 +85,5 @@ Also using **DeepSeek Harness (DSH)**? Check out the companion edition featuring
 
 ## License & Art Attribution
 
-- Configuration and code are released under the [MIT License](./LICENSE).
+- Configuration and code are released under [MITNC-1.0](./LICENSE) (`MIT + NO CLAUDE License`, `LicenseRef-MITNC-1.0`).
 - The 3D ink-wash landscapes, crane keyframes, and Song-style stationery artwork are AI-assisted illustrations post-processed with manual composition cleanup, pixel-level alpha matting, template registration, and OpenCV DIS optical-flow interpolation.
