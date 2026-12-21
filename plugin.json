@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "ink-relief",
+  "displayName": "Ink Relief · 墨岚浮山",
+  "version": "1.0.0",
+  "description": "Stark black-and-white 3D Chinese ink-wash (Shuimo) light theme with 24-frame hand-painted flying cranes, vermilion sun, and Song-style stationery.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "SpongeBaby-124",
+    "url": "https://github.com/SpongeBaby-124"
+  },
+  "homepage": "https://github.com/SpongeBaby-124/ink-relief-agy#readme",
+  "repository": "https://github.com/SpongeBaby-124/ink-relief-agy",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "light-theme",
+    "chinese-ink-wash",
+    "sumi-e",
+    "shuimo",
+    "wallpaper",
+    "animated-svg",
+    "minimalist"
+  ],
+  "suggestedPrompts": [
+    "Adjust Ink Relief composer opacity or ink mist density",
+    "Switch Ink Relief syntax highlighting to ultra-minimal monochrome ink",
+    "Create a matching Ink Relief Dark (Night Ink Mountain) theme variant"
+  ]
+}

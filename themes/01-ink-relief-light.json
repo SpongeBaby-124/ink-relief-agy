@@ -1,0 +1,63 @@
+{
+  // 浅色旗舰：墨岚浮山 — 极致黑白焦墨雪宣 × 3D 斧劈山水古松 × 冰清白玉墨笺输入框 × 国画矿彩代码高亮
+  "id": "ink-relief-light",
+  "label": "Ink Relief",
+  "mode": "light",
+  "seeds": {
+    "background": "#FBFCF7",
+    "foreground": "#101214",
+    "primary": "#14171A",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#1E3342",
+    "sidebar": "#F3F4F0",
+    "card": "#F3F4EF99",
+    "homeGlow": "#14171A0E",
+    "border": "#181C2012",
+    "cardBorder": "#181C2033",
+    "link": "#1D4E6B",
+    "success": "#1F6347",
+    "warning": "#925312",
+    "error": "#B22E28",
+    "sidebarStrong": "#EAECE8",
+    "cardStrong": "#F6F7F3",
+    "borderStrong": "#181C202E",
+    "cardBorderStrong": "#181C2052"
+  },
+  "syntax": {
+    "comment": "#616870",
+    "punctuation": "#4B525A",
+    "property": "#1E5168",
+    "deleted": "#B22E28",
+    "inserted": "#1F6347",
+    "tag": "#A8332D",
+    "constant": "#8B4B16",
+    "number": "#AC322C",
+    "string": "#1E6144",
+    "attrName": "#6E4F1B",
+    "builtin": "#1A5B5F",
+    "operator": "#2E353D",
+    "variable": "#101214",
+    "attrValue": "#1E6144",
+    "keyword": "#1D3F59",
+    "function": "#854516",
+    "className": "#573C6B",
+    "regex": "#803452"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/ink-relief-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/ink-relief-chat.jpg",
+      "rendering": "auto",
+      "opacity": 0.98
+    },
+    "chatColumn": {
+      "src": "assets/ink-mist-drift.svg",
+      "rendering": "auto",
+      "opacity": 0.95
+    }
+  }
+}
