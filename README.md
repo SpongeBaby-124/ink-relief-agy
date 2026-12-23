@@ -6,7 +6,7 @@
 
 **极致黑白 3D 中国水墨画 × 24 帧手绘水墨远鹤动画 × 宋式幽兰寒梅花笺**
 
-简体中文 | [English](./README.en.md) · **姐妹仓库（DeepSeek Harness 毛玻璃版）**：[`SpongeBaby-124/ink-relief-dsh`](https://github.com/SpongeBaby-124/ink-relief-dsh)
+简体中文 | [English](./README.en.md) · **姐妹仓库**：[`ink-relief-studio`](https://github.com/SpongeBaby-124/ink-relief-studio)（AGY 液态玻璃增强版） · [`ink-relief-dsh`](https://github.com/SpongeBaby-124/ink-relief-dsh)（DeepSeek Harness 液态玻璃版）
 
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-B22E28.svg)](./LICENSE)
 [![Google Antigravity](https://img.shields.io/badge/Google%20Antigravity-Theme%20Plugin-14171A.svg)](https://antigravity.google/docs/themes)
